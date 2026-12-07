@@ -76,7 +76,36 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_overlap|55980000|127730000|9b3f0f4c-bbf4-428a-9330-027f0eb9bc12|ae050b2a-3033-4d28-9c8c-8e1cd16d2f02",
+          ""
+        ],
+        [
+          "silk_overlap|58520000|121190000|7f81cab0-2dcd-4d3d-8a8e-01c570e9c3c0|9b3f0f4c-bbf4-428a-9330-027f0eb9bc12",
+          ""
+        ],
+        [
+          "silk_overlap|60960000|121190000|7f81cab0-2dcd-4d3d-8a8e-01c570e9c3c0|cc27bf04-04e3-485a-a0c1-da5e55eb8dd8",
+          ""
+        ],
+        [
+          "silk_overlap|63400000|121190000|1255c86e-bec3-4fe3-90e7-c412b7dad4ac|cc27bf04-04e3-485a-a0c1-da5e55eb8dd8",
+          ""
+        ],
+        [
+          "silk_overlap|66140000|127730000|1255c86e-bec3-4fe3-90e7-c412b7dad4ac|2a7a6133-268f-4123-98fb-6934b639ce0a",
+          ""
+        ],
+        [
+          "silk_overlap|68480000|127730000|2a7a6133-268f-4123-98fb-6934b639ce0a|b8087cc1-65ef-4d90-81b8-01cb53a703b6",
+          ""
+        ],
+        [
+          "silk_overlap|71220000|121190000|b8087cc1-65ef-4d90-81b8-01cb53a703b6|c7ee56a7-d287-4458-bffd-faf86eed1079",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -86,7 +115,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -162,7 +191,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -214,7 +243,8 @@
       ],
       "track_widths": [
         0.0,
-        0.254
+        0.254,
+        0.635
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -679,7 +709,7 @@
         "uuid": "2c284a6f-eefc-412d-b27d-818348388e78"
       }
     ],
-    "used_designators": "#PWR1-32,#PWR64,#PWR68-71,C1-3,D1-9,J1-2,R1-10,SW60-62,TP1-4,U1-16",
+    "used_designators": "#PWR1-32,#PWR64,#PWR68-72,C1-3,D1-9,J1-3,R1-10,SW60-62,TP1-4,U1-16",
     "variants": []
   },
   "sheets": [
