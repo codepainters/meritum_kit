@@ -1,0 +1,20 @@
+GAL16V8     ; ...is enough
+MEMOROID
+
+A7  A4       A5    A6 A14 A15 /MREQ   /RD      /WR      GND
+NC  LED_LOAD /IORQ NC NC  NC  /RAM_CE /RAM_OE  /RAM_WE  VCC
+
+
+/RAM_OE = /MREQ + /RD
+/RAM_WE = /MREQ + /WR
+
+; A[15..14] == 00 is for ROM, rest is RAM
+RAM_CE = A14 + A15
+
+
+; LED_LOAD - A[7..4] == 1100 
+LED_LOAD = IORQ * WR * A7 * A6 * /A5 * /A4
+
+DESCRIPTION
+
+Memoroid - Meritum II RAM helper board
