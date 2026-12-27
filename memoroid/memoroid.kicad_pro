@@ -60,8 +60,8 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
-          "min_island_area": 10.0,
+          "min_clearance": 0.4064,
+          "min_island_area": 9.99999999996,
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
@@ -78,31 +78,31 @@
       ],
       "drc_exclusions": [
         [
-          "silk_overlap|55980000|127730000|9b3f0f4c-bbf4-428a-9330-027f0eb9bc12|ae050b2a-3033-4d28-9c8c-8e1cd16d2f02",
+          "silk_overlap|76935000|75025000|b8087cc1-65ef-4d90-81b8-01cb53a703b6|c7ee56a7-d287-4458-bffd-faf86eed1079",
           ""
         ],
         [
-          "silk_overlap|58520000|121190000|7f81cab0-2dcd-4d3d-8a8e-01c570e9c3c0|9b3f0f4c-bbf4-428a-9330-027f0eb9bc12",
+          "silk_overlap|79475000|68485000|2a7a6133-268f-4123-98fb-6934b639ce0a|b8087cc1-65ef-4d90-81b8-01cb53a703b6",
           ""
         ],
         [
-          "silk_overlap|60960000|121190000|7f81cab0-2dcd-4d3d-8a8e-01c570e9c3c0|cc27bf04-04e3-485a-a0c1-da5e55eb8dd8",
+          "silk_overlap|81915000|68485000|1255c86e-bec3-4fe3-90e7-c412b7dad4ac|2a7a6133-268f-4123-98fb-6934b639ce0a",
           ""
         ],
         [
-          "silk_overlap|63400000|121190000|1255c86e-bec3-4fe3-90e7-c412b7dad4ac|cc27bf04-04e3-485a-a0c1-da5e55eb8dd8",
+          "silk_overlap|84455000|75025000|1255c86e-bec3-4fe3-90e7-c412b7dad4ac|cc27bf04-04e3-485a-a0c1-da5e55eb8dd8",
           ""
         ],
         [
-          "silk_overlap|66140000|127730000|1255c86e-bec3-4fe3-90e7-c412b7dad4ac|2a7a6133-268f-4123-98fb-6934b639ce0a",
+          "silk_overlap|86995000|75025000|7f81cab0-2dcd-4d3d-8a8e-01c570e9c3c0|cc27bf04-04e3-485a-a0c1-da5e55eb8dd8",
           ""
         ],
         [
-          "silk_overlap|68480000|127730000|2a7a6133-268f-4123-98fb-6934b639ce0a|b8087cc1-65ef-4d90-81b8-01cb53a703b6",
+          "silk_overlap|89435000|75025000|7f81cab0-2dcd-4d3d-8a8e-01c570e9c3c0|9b3f0f4c-bbf4-428a-9330-027f0eb9bc12",
           ""
         ],
         [
-          "silk_overlap|71220000|121190000|b8087cc1-65ef-4d90-81b8-01cb53a703b6|c7ee56a7-d287-4458-bffd-faf86eed1079",
+          "silk_overlap|91975000|68485000|9b3f0f4c-bbf4-428a-9330-027f0eb9bc12|ae050b2a-3033-4d28-9c8c-8e1cd16d2f02",
           ""
         ]
       ],

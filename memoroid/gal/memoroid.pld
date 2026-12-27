@@ -1,8 +1,9 @@
 GAL16V8     ; ...is enough
 MEMOROID
 
-A7  A4       A5    A6 A14 A15 /MREQ   /RD      /WR      GND
-NC  LED_LOAD /IORQ NC NC  NC  /RAM_CE /RAM_OE  /RAM_WE  VCC
+/RD /WR     /IORQ   /MREQ   A7 A15 A14 A6 A4       GND
+A5  /RAM_WE /RAM_OE /RAM_CE NC NC  NC  NC LED_LOAD VCC
+
 
 
 /RAM_OE = /MREQ + /RD

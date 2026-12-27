@@ -4039,8 +4039,20 @@
 		(uuid "f60bd51f-2232-4156-9e48-633b0c430915")
 	)
 	(no_connect
-		(at 45.72 127)
-		(uuid "d143ae41-2407-418b-8fd2-3186bea06af4")
+		(at 66.04 114.3)
+		(uuid "155d5288-68e4-4a76-89b4-fcd6c6f31f0b")
+	)
+	(no_connect
+		(at 66.04 119.38)
+		(uuid "24e75141-f258-4536-85b1-572dec027d13")
+	)
+	(no_connect
+		(at 66.04 116.84)
+		(uuid "36f2b2a1-07e6-41b0-a23d-25b20f016100")
+	)
+	(no_connect
+		(at 66.04 111.76)
+		(uuid "ee7d2613-b3eb-4dea-81c8-dc87a5b042c6")
 	)
 	(bus_entry
 		(at 67.31 40.64)
@@ -4894,16 +4906,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 119.38) (xy 77.47 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "161b8dba-22f5-4fa5-b3e5-2818a6b6fac4")
-	)
-	(wire
-		(pts
 			(xy 200.66 55.88) (xy 199.39 55.88)
 		)
 		(stroke
@@ -5214,6 +5216,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 109.22) (xy 77.47 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "385c4b09-0d85-4b62-9c3e-7a534fcfb949")
+	)
+	(wire
+		(pts
 			(xy 36.83 111.76) (xy 45.72 111.76)
 		)
 		(stroke
@@ -5491,6 +5503,16 @@
 			(type default)
 		)
 		(uuid "5a198ba6-16b4-4737-9a5e-51013d177832")
+	)
+	(wire
+		(pts
+			(xy 36.83 127) (xy 45.72 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a221196-a1db-49f8-9598-bb1b1f3caa66")
 	)
 	(bus
 		(pts
@@ -5871,16 +5893,6 @@
 			(type default)
 		)
 		(uuid "7da02781-f585-4ed5-8ec0-f4dc31cc3ecf")
-	)
-	(wire
-		(pts
-			(xy 66.04 116.84) (xy 77.47 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e112e3c-4ed3-47ba-96f8-bd65840b81f3")
 	)
 	(bus
 		(pts
@@ -6743,7 +6755,7 @@
 		(uuid "fd61076b-d8db-497b-b3cf-b8ec1a3bef2c")
 	)
 	(label "D5"
-		(at 198.12 43.18 180)
+		(at 198.12 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6763,7 +6775,7 @@
 		(uuid "03c20107-6c50-450a-9faa-d111f5654067")
 	)
 	(label "A7"
-		(at 39.37 104.14 0)
+		(at 39.37 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6803,7 +6815,7 @@
 		(uuid "152a73c5-1ca7-4cb8-bde8-50a09716bf09")
 	)
 	(label "D2"
-		(at 198.12 35.56 180)
+		(at 198.12 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6983,7 +6995,7 @@
 		(uuid "3c26f850-c806-4be4-841e-b6cbc4c96f5d")
 	)
 	(label "~{WR}"
-		(at 39.37 124.46 0)
+		(at 39.37 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7003,7 +7015,7 @@
 		(uuid "3d41ae37-9380-410c-9c08-6370aae9bdf2")
 	)
 	(label "LED_LOAD"
-		(at 67.31 104.14 0)
+		(at 67.31 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7023,7 +7035,7 @@
 		(uuid "4034530c-1b06-40ea-81c1-907f93d89911")
 	)
 	(label "A5"
-		(at 39.37 109.22 0)
+		(at 39.37 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7253,7 +7265,7 @@
 		(uuid "75c23fde-506c-4f94-916c-aef6b92b9856")
 	)
 	(label "D0"
-		(at 198.12 30.48 180)
+		(at 198.12 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7283,7 +7295,7 @@
 		(uuid "831feb00-e8fc-450e-af92-b84183da1ef8")
 	)
 	(label "D1"
-		(at 198.12 33.02 180)
+		(at 198.12 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7303,7 +7315,7 @@
 		(uuid "873e4ad1-6700-4045-8da1-1d436bf9976d")
 	)
 	(label "A4"
-		(at 39.37 106.68 0)
+		(at 39.37 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7333,7 +7345,7 @@
 		(uuid "88ea4455-95b9-4040-9520-1dfbcc199dac")
 	)
 	(label "D4"
-		(at 198.12 40.64 180)
+		(at 198.12 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7403,7 +7415,7 @@
 		(uuid "94a0b56c-c368-4dc9-9c4e-efa31396c779")
 	)
 	(label "D3"
-		(at 198.12 38.1 180)
+		(at 198.12 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7663,7 +7675,7 @@
 		(uuid "deef3468-9f90-4905-bef8-0803a9acebeb")
 	)
 	(label "~{RAM_WE}"
-		(at 67.31 121.92 0)
+		(at 67.31 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7673,7 +7685,7 @@
 		(uuid "df6d4707-e07d-4004-8a55-51f73252f7fb")
 	)
 	(label "D6"
-		(at 198.12 45.72 180)
+		(at 198.12 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7683,7 +7695,7 @@
 		(uuid "e06f8093-eeff-4d76-a507-a2baf06058d6")
 	)
 	(label "D7"
-		(at 198.12 48.26 180)
+		(at 198.12 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7693,7 +7705,7 @@
 		(uuid "e5623612-1af9-4e8c-87b8-7f93246350d7")
 	)
 	(label "~{RD}"
-		(at 39.37 121.92 0)
+		(at 39.37 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7733,7 +7745,7 @@
 		(uuid "e6306df7-f57f-44ee-9664-9d5d8b1431ed")
 	)
 	(label "~{IORQ}"
-		(at 67.31 106.68 0)
+		(at 39.37 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7763,7 +7775,7 @@
 		(uuid "ea3e3723-8894-428b-a47c-44c61b324c04")
 	)
 	(label "A6"
-		(at 39.37 111.76 0)
+		(at 39.37 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7803,7 +7815,7 @@
 		(uuid "f3fbc69f-867c-4286-9c63-b63638b559eb")
 	)
 	(label "~{RAM_OE}"
-		(at 67.31 119.38 0)
+		(at 67.31 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7813,7 +7825,7 @@
 		(uuid "f49b3189-da73-420b-b3de-a86becd980b0")
 	)
 	(label "A14"
-		(at 39.37 114.3 0)
+		(at 39.37 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7843,7 +7855,7 @@
 		(uuid "fb137762-dc95-4a06-ada7-265faba9fbe3")
 	)
 	(label "~{MREQ}"
-		(at 38.1 119.38 0)
+		(at 39.37 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7853,7 +7865,7 @@
 		(uuid "fcb2898d-65f6-4272-863a-46cdf3bd4a5f")
 	)
 	(label "~{RAM_CE}"
-		(at 67.31 116.84 0)
+		(at 67.31 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -2,24 +2,24 @@
 
  Pin # | Name     | Pin Type
 -----------------------------
-   1   | A7       | Input
-   2   | A4       | Input
-   3   | A5       | Input
-   4   | A6       | Input
-   5   | A14      | Input
+   1   | /RD      | Input
+   2   | /WR      | Input
+   3   | /IORQ    | Input
+   4   | /MREQ    | Input
+   5   | A7       | Input
    6   | A15      | Input
-   7   | /MREQ    | Input
-   8   | /RD      | Input
-   9   | /WR      | Input
+   7   | A14      | Input
+   8   | A6       | Input
+   9   | A4       | Input
   10   | GND      | GND
-  11   | NC       | Input
-  12   | LED_LOAD | Output
-  13   | /IORQ    | Input
-  14   | NC       | NC
+  11   | A5       | Input
+  12   | /RAM_WE  | Output
+  13   | /RAM_OE  | Output
+  14   | /RAM_CE  | Output
   15   | NC       | NC
   16   | NC       | NC
-  17   | /RAM_CE  | Output
-  18   | /RAM_OE  | Output
-  19   | /RAM_WE  | Output
+  17   | NC       | NC
+  18   | NC       | NC
+  19   | LED_LOAD | Output
   20   | VCC      | VCC
 
