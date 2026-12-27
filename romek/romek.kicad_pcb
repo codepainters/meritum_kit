@@ -337,7 +337,7 @@
 		(fp_text user "${REFERENCE}"
 			(at 7.62 13.97 0)
 			(layer "F.Fab")
-			(uuid "c901525f-f845-439d-8352-8dc538ce1a36")
+			(uuid "d641fcdf-78f9-4b6e-8755-3df8c845f830")
 			(effects
 				(font
 					(size 1 1)
@@ -925,7 +925,7 @@
 		(fp_text user "${REFERENCE}"
 			(at 7.62 16.51 0)
 			(layer "F.Fab")
-			(uuid "c323b856-cf76-4f90-9da5-74b9c608af9a")
+			(uuid "9402a91d-6c3b-4bdd-a8c0-cc560043d024")
 			(effects
 				(font
 					(size 1 1)
@@ -1571,26 +1571,26 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "ROMek v1.0"
-		(at 141.732 81.28 0)
+	(gr_text "https://github.com/codepainters/meritum_kit/"
+		(at 152.4 84.1375 0)
 		(layer "B.SilkS")
-		(uuid "f12e6e2d-bdc1-4ba9-8715-2fa634a60d52")
+		(uuid "826179a8-90bf-4d1d-9cdb-8047d3452360")
 		(effects
 			(font
-				(size 0.762 0.762)
+				(size 0.9 0.9)
 				(thickness 0.1524)
 				(bold yes)
 			)
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "https://github.com/codepainters/meritum_kit/"
-		(at 151.384 83.82 0)
+	(gr_text "ROMek v1.0"
+		(at 141.732 81.28 0)
 		(layer "B.SilkS")
-		(uuid "826179a8-90bf-4d1d-9cdb-8047d3452360")
+		(uuid "f12e6e2d-bdc1-4ba9-8715-2fa634a60d52")
 		(effects
 			(font
-				(size 0.762 0.762)
+				(size 1 1)
 				(thickness 0.1524)
 				(bold yes)
 			)
@@ -1892,6 +1892,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "e091cb6e-62ab-40d1-9101-d64aaaf220ef")
+	)
+	(segment
+		(start 129.2225 69.215)
+		(end 132.715 69.215)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "7ee928a8-e025-4ea1-9476-62305c2b6990")
 	)
 	(segment
 		(start 122.555 89.535)
