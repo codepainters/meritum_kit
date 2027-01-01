@@ -2,6 +2,8 @@
 
 Klawiatura serwisowa do Meritum. Wraz z [memoroid](../memoroid) pozwala na uruchomienie Meritum bez oryginalnej płyty klawiatury.
 
+![](klawicord_render.png)
+
 W tym katalogu:
 
 * [klawicord.kicad_pro](klawicord.kicad_pro) - projekt w formacie KiCad

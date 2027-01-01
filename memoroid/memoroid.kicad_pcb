@@ -1746,15 +1746,15 @@
 			(uuid "116aaeeb-9ecb-4427-9f09-972a01bb8e4f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x16_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x16_P2.54mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2.54 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -4781,7 +4781,7 @@
 			(uuid "81761ce5-2700-4554-8293-2925e9fb4289")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOP-32_11.305x20.495mm_P1.27mm.step"
+		(model "${KIPRJMOD}/3d/SSOP-32_11.305x20.495mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
